@@ -1,0 +1,13 @@
+.bulb{
+    width: 400px;
+    height: 400px;
+    background-color: #fff;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+button{
+    width: 100px;
+    height: 60px;
+    margin: 50px 130px;
+    
+}
